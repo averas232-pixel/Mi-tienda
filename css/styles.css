@@ -1,17 +1,74 @@
-/* HERO */
-.hero {
-  min-height: 70vh;
-  background: linear-gradient(135deg, rgba(0,0,0,.6), rgba(0,0,0,.4)),
-              url('https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+/* ==========================================================================
+   1. VARIABLES Y RESET
+   ========================================================================== */
+:root {
+  --primary-color: #0d6efd;
+  --success-color: #198754;
+  --warning-color: #ffc107;
+  --dark-color: #212529;
 }
 
-/* Botón WhatsApp flotante */
+html {
+  scroll-behavior: smooth; /* Desplazamiento suave al hacer clic en el menú */
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #333;
+}
+
+/* ==========================================================================
+   2. SECCIÓN HERO
+   ========================================================================== */
+.hero {
+  min-height: 70vh;
+  /* Fondo oscuro + imagen de Unsplash para un look profesional */
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.4)),
+              url('https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  background-attachment: fixed; /* Efecto Parallax sutil */
+}
+
+/* ==========================================================================
+   3. TARJETAS DE PRODUCTOS
+   ========================================================================== */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Efecto al pasar el mouse por la tarjeta */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Ajuste de la imagen del producto */
+.card-img-top {
+  transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.05); /* Zoom suave a la imagen */
+}
+
+/* Badges de los productos */
+.badge {
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  border-radius: 20px;
+}
+
+/* ==========================================================================
+   4. BOTÓN FLOTANTE DE WHATSAPP
+   ========================================================================== */
 .whatsapp-float {
   position: fixed;
   bottom: 25px;
   right: 25px;
   background: #25d366;
-  color: #fff;
+  color: #fff !important;
   width: 60px;
   height: 60px;
   border-radius: 50%;
@@ -19,19 +76,45 @@
   align-items: center;
   justify-content: center;
   font-size: 32px;
-  box-shadow: 0 4px 12px rgba(0,0,0,.3);
-  z-index: 999;
-  transition: transform .2s;
-}
-.whatsapp-float:hover {
-  transform: scale(1.1);
-  color: #fff;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+  z-index: 1000;
+  transition: all 0.3s ease;
+  text-decoration: none;
 }
 
-/* Hover en cards */
-.card {
-  transition: transform .25s;
+.whatsapp-float:hover {
+  transform: scale(1.1) rotate(-10deg);
+  background: #20b858;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
 }
-.card:hover {
-  transform: translateY(-5px);
+
+/* ==========================================================================
+   5. PROMOCIONES
+   ========================================================================== */
+.p-4.rounded-4 {
+  transition: transform 0.3s ease;
 }
+
+.p-4.rounded-4:hover {
+  transform: scale(1.02);
+}
+
+/* ==========================================================================
+   6. FORMULARIO
+   ========================================================================== */
+form {
+  transition: box-shadow 0.3s ease;
+}
+
+/* Resaltar el campo que está activo */
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* ==========================================================================
+   7. FOOTER
+   ========================================================================== */
+footer {
+  background-color: #1a1a1a !important;
+} 

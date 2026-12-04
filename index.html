@@ -4,14 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mi Tienda | Venta y Promoción</title>
+  <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Estilos personalizados -->
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
 <!-- ================= NAVBAR ================= -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
   <div class="container">
     <a class="navbar-brand fw-bold" href="#">🛍️ Mi Tienda</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
@@ -32,24 +35,32 @@
   <div class="container">
     <h1 class="display-4 fw-bold">Los mejores productos al mejor precio</h1>
     <p class="lead">Calidad garantizada y envío rápido a todo el país 🇵🇪</p>
-    <a href="#productos" class="btn btn-warning btn-lg mt-3">Ver Productos</a>
+    <a href="#productos" class="btn btn-warning btn-lg mt-3 fw-bold px-4">Ver Productos</a>
   </div>
 </section>
 
 <!-- ================= PRODUCTOS ================= -->
-<section id="productos" class="py-5">
+<section id="productos" class="py-5 bg-white">
   <div class="container">
-    <h2 class="text-center mb-4 fw-bold">Nuestros Productos</h2>
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Nuestros Productos</h2>
+      <p class="text-muted">Selección exclusiva para ti</p>
+    </div>
     <div class="row g-4">
 
+      <!-- Producto 1 -->
       <div class="col-md-4">
-        <div class="card h-100 shadow-sm">
-          <img src="https://placehold.co/600x400/0d6efd/ffffff?text=Producto+1" class="card-img-top" alt="Producto Premium">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80"
+                 class="card-img-top" alt="Audífonos Inalámbricos" style="height:220px; object-fit:cover;">
+            <span class="badge bg-danger position-absolute top-0 end-0 m-2 px-3 py-2">🔥 Top ventas</span>
+          </div>
           <div class="card-body d-flex flex-column">
-            <h5 class="card-title">Producto Premium</h5>
-            <p class="card-text">Calidad excepcional para el día a día.</p>
-            <p class="fw-bold text-success">S/ 99.90</p>
-            <a href="https://wa.me/51999999999?text=Hola%2C%20me%20interesa%20el%20Producto%20Premium"
+            <h5 class="card-title fw-bold">Audífonos Inalámbricos</h5>
+            <p class="card-text text-muted small flex-grow-1">Sonido de alta fidelidad con cancelación de ruido.</p>
+            <p class="fw-bold text-success fs-5 mb-3">S/ 199.90</p>
+            <a href="https://wa.me/51999999999?text=Hola%2C%20me%20interesan%20los%20Aud%C3%ADfonos%20Inal%C3%A1mbricos"
                target="_blank" rel="noopener" class="btn btn-primary w-100 mt-auto">
               <i class="bi bi-cart-plus"></i> Comprar
             </a>
@@ -57,14 +68,19 @@
         </div>
       </div>
 
+      <!-- Producto 2 -->
       <div class="col-md-4">
-        <div class="card h-100 shadow-sm">
-          <img src="https://placehold.co/600x400/198754/ffffff?text=Producto+2" class="card-img-top" alt="Producto Deluxe">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80"
+                 class="card-img-top" alt="Reloj Minimalista" style="height:220px; object-fit:cover;">
+            <span class="badge bg-success position-absolute top-0 end-0 m-2 px-3 py-2">✨ Nuevo</span>
+          </div>
           <div class="card-body d-flex flex-column">
-            <h5 class="card-title">Producto Deluxe</h5>
-            <p class="card-text">Diseño elegante y resistente.</p>
-            <p class="fw-bold text-success">S/ 149.90</p>
-            <a href="https://wa.me/51999999999?text=Hola%2C%20me%20interesa%20el%20Producto%20Deluxe"
+            <h5 class="card-title fw-bold">Reloj Minimalista</h5>
+            <p class="card-text text-muted small flex-grow-1">Diseño elegante y resistente al agua.</p>
+            <p class="fw-bold text-success fs-5 mb-3">S/ 259.90</p>
+            <a href="https://wa.me/51999999999?text=Hola%2C%20me%20interesa%20el%20Reloj%20Minimalista"
                target="_blank" rel="noopener" class="btn btn-primary w-100 mt-auto">
               <i class="bi bi-cart-plus"></i> Comprar
             </a>
@@ -72,14 +88,19 @@
         </div>
       </div>
 
+      <!-- Producto 3 -->
       <div class="col-md-4">
-        <div class="card h-100 shadow-sm">
-          <img src="https://placehold.co/600x400/dc3545/ffffff?text=Producto+3" class="card-img-top" alt="Producto Económico">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+                 class="card-img-top" alt="Zapatillas Deportivas" style="height:220px; object-fit:cover;">
+            <span class="badge bg-warning text-dark position-absolute top-0 end-0 m-2 px-3 py-2">💸 Oferta</span>
+          </div>
           <div class="card-body d-flex flex-column">
-            <h5 class="card-title">Producto Económico</h5>
-            <p class="card-text">La mejor relación calidad-precio.</p>
-            <p class="fw-bold text-success">S/ 49.90</p>
-            <a href="https://wa.me/51999999999?text=Hola%2C%20me%20interesa%20el%20Producto%20Econ%C3%B3mico"
+            <h5 class="card-title fw-bold">Zapatillas Deportivas</h5>
+            <p class="card-text text-muted small flex-grow-1">Comodidad y estilo para el día a día.</p>
+            <p class="fw-bold text-success fs-5 mb-3">S/ 149.90</p>
+            <a href="https://wa.me/51999999999?text=Hola%2C%20me%20interesan%20las%20Zapatillas%20Deportivas"
                target="_blank" rel="noopener" class="btn btn-primary w-100 mt-auto">
               <i class="bi bi-cart-plus"></i> Comprar
             </a>
@@ -97,14 +118,14 @@
     <h2 class="text-center mb-4 fw-bold">🔥 Promociones Especiales</h2>
     <div class="row g-4">
       <div class="col-md-6">
-        <div class="p-4 rounded shadow-sm text-white" style="background: linear-gradient(45deg,#ff416c,#ff4b2b);">
-          <h4>2x1 en Productos Premium</h4>
+        <div class="p-4 rounded-4 shadow-sm text-white h-100" style="background: linear-gradient(45deg,#ff416c,#ff4b2b);">
+          <h4 class="fw-bold">2x1 en Productos Premium</h4>
           <p class="mb-0">Válido hasta fin de mes. ¡Aprovecha ya!</p>
         </div>
       </div>
       <div class="col-md-6">
-        <div class="p-4 rounded shadow-sm text-white" style="background: linear-gradient(45deg,#1e3c72,#2a5298);">
-          <h4>Envío gratis + S/ 20 descuento</h4>
+        <div class="p-4 rounded-4 shadow-sm text-white h-100" style="background: linear-gradient(45deg,#1e3c72,#2a5298);">
+          <h4 class="fw-bold">Envío gratis + S/ 20 descuento</h4>
           <p class="mb-0">En compras mayores a S/ 150.</p>
         </div>
       </div>
@@ -112,47 +133,49 @@
   </div>
 </section>
 
-<!-- ================= FORMULARIO ================= -->
-<section id="contacto" class="py-5">
+<!-- ================= FORMULARIO DE CONTACTO ================= -->
+<section id="contacto" class="py-5 bg-white">
   <div class="container">
-    <h2 class="text-center mb-4 fw-bold">Contáctanos</h2>
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Contáctanos</h2>
+      <p class="text-muted">Déjanos tus datos y te responderemos pronto</p>
+    </div>
     <div class="row justify-content-center">
-      <div class="col-md-8">
-
-        <!-- Formulario HTML nativo con validación del navegador -->
-        <form action="https://formsubmit.co/tucorreo@ejemplo.com" method="POST" class="row g-3">
-
-          <!-- Opciones de FormSubmit -->
+      <div class="col-md-8 col-lg-6">
+        <!-- Formulario HTML nativo (sin JS propio) -->
+        <form action="https://formsubmit.co/tucorreo@ejemplo.com" method="POST" class="shadow p-4 rounded-4 bg-light">
+          
+          <!-- Configuración de FormSubmit -->
           <input type="hidden" name="_captcha" value="false">
           <input type="hidden" name="_subject" value="Nuevo mensaje desde Mi Tienda">
-
-          <div class="col-md-6">
-            <label for="nombre" class="form-label">Nombre completo</label>
+          
+          <div class="mb-3">
+            <label for="nombre" class="form-label fw-semibold">Nombre completo</label>
             <input type="text" class="form-control" id="nombre" name="nombre"
                    placeholder="Tu nombre" required minlength="3">
           </div>
-
-          <div class="col-md-6">
-            <label for="email" class="form-label">Correo electrónico</label>
+          
+          <div class="mb-3">
+            <label for="email" class="form-label fw-semibold">Correo electrónico</label>
             <input type="email" class="form-control" id="email" name="email"
                    placeholder="tu@correo.com" required>
           </div>
-
-          <div class="col-12">
-            <label for="telefono" class="form-label">Teléfono (opcional)</label>
+          
+          <div class="mb-3">
+            <label for="telefono" class="form-label fw-semibold">Teléfono (opcional)</label>
             <input type="tel" class="form-control" id="telefono" name="telefono"
                    pattern="[0-9]{9}" placeholder="999999999">
           </div>
-
-          <div class="col-12">
-            <label for="mensaje" class="form-label">Mensaje</label>
+          
+          <div class="mb-4">
+            <label for="mensaje" class="form-label fw-semibold">Mensaje</label>
             <textarea class="form-control" id="mensaje" name="mensaje"
                       rows="4" required minlength="10"
                       placeholder="Cuéntanos qué producto te interesa..."></textarea>
           </div>
-
-          <div class="col-12 text-center">
-            <button class="btn btn-success btn-lg px-5" type="submit">
+          
+          <div class="text-center">
+            <button class="btn btn-success btn-lg px-5 fw-bold" type="submit">
               <i class="bi bi-send"></i> Enviar mensaje
             </button>
           </div>
@@ -161,25 +184,26 @@
         <p class="text-muted small text-center mt-3">
           * También puedes escribirnos directo por WhatsApp con el botón verde 👇
         </p>
-
       </div>
     </div>
   </div>
 </section>
 
 <!-- ================= BOTÓN WHATSAPP FLOTANTE ================= -->
-<a href="https://wa.me/51999999999?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20productos"
+<a href="https://wa.me/51972458920?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20productos"
    class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
   <i class="bi bi-whatsapp"></i>
 </a>
 
 <!-- ================= FOOTER ================= -->
-<footer class="bg-dark text-white text-center py-3">
-  <p class="mb-0">© 2025 Mi Tienda. Todos los derechos reservados.</p>
+<footer class="bg-dark text-white text-center py-4">
+  <div class="container">
+    <p class="mb-1 fw-bold">🛍️ Mi Tienda</p>
+    <p class="mb-0 small text-muted">© 2026 Mi Tienda. Todos los derechos reservados.</p>
+  </div>
 </footer>
 
-<!-- Bootstrap JS (solo para el navbar mobile y componentes) -->
+<!-- Bootstrap 5 JS (necesario para el menú hamburguesa en móvil) -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
 </body>
 </html>
