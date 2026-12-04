@@ -3,48 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi Tienda | Venta y Promoción</title>
-  <!-- Bootstrap 5 CSS -->
+  <title>TOMARKET | Venta y Promoción</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Bootstrap Icons -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-  <!-- Estilos personalizados -->
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-<!-- ================= NAVBAR ================= -->
+<!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
   <div class="container">
-    <a class="navbar-brand fw-bold" href="#">🛍️ Mi Tienda</a>
+    <!-- Nuevo nombre de la tienda con estilo -->
+    <a class="navbar-brand brand-logo" href="#">TOMARKET</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navMenu">
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
-        <li class="nav-item"><a class="nav-link" href="#promociones">Promociones</a></li>
+        <li class="nav-item"><a class="nav-link" href="productos.html">Catálogo Completo</a></li>
+        <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
         <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
       </ul>
     </div>
   </div>
 </nav>
 
-<!-- ================= HERO ================= -->
+<!-- HERO / PRESENTACIÓN -->
 <section class="hero text-white text-center d-flex align-items-center">
   <div class="container">
-    <h1 class="display-4 fw-bold">Los mejores productos al mejor precio</h1>
-    <p class="lead">Calidad garantizada y envío rápido a todo el país 🇵🇪</p>
-    <a href="#productos" class="btn btn-warning btn-lg mt-3 fw-bold px-4">Ver Productos</a>
+    <h1 class="display-3 fw-bold mb-3">Descubre lo mejor en TOMARKET</h1>
+    <p class="lead fs-4 mb-4">Calidad garantizada, envíos rápidos y la mejor atención para ti.</p>
+    <a href="#productos" class="btn btn-primary btn-lg mt-3 fw-bold px-5 py-3 rounded-pill shadow">Explorar Productos</a>
   </div>
 </section>
 
-<!-- ================= PRODUCTOS ================= -->
+<!-- PRODUCTOS DESTACADOS -->
 <section id="productos" class="py-5 bg-white">
   <div class="container">
     <div class="text-center mb-5">
-      <h2 class="fw-bold">Nuestros Productos</h2>
-      <p class="text-muted">Selección exclusiva para ti</p>
+      <h2 class="fw-bold text-uppercase tracking-wide">Productos Destacados</h2>
+      <p class="text-muted fs-5">Los favoritos de nuestros clientes</p>
     </div>
     <div class="row g-4">
 
@@ -52,18 +51,17 @@
       <div class="col-md-4">
         <div class="card h-100 shadow-sm border-0">
           <div class="position-relative">
-            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80"
-                 class="card-img-top" alt="Audífonos Inalámbricos" style="height:220px; object-fit:cover;">
-            <span class="badge bg-danger position-absolute top-0 end-0 m-2 px-3 py-2">🔥 Top ventas</span>
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Audífonos" style="height:220px; object-fit:cover;">
+            <span class="badge bg-danger position-absolute top-0 end-0 m-2 px-3 py-2 rounded-0">Top Ventas</span>
           </div>
           <div class="card-body d-flex flex-column">
             <h5 class="card-title fw-bold">Audífonos Inalámbricos</h5>
             <p class="card-text text-muted small flex-grow-1">Sonido de alta fidelidad con cancelación de ruido.</p>
-            <p class="fw-bold text-success fs-5 mb-3">S/ 199.90</p>
-            <a href="https://wa.me/51999999999?text=Hola%2C%20me%20interesan%20los%20Aud%C3%ADfonos%20Inal%C3%A1mbricos"
-               target="_blank" rel="noopener" class="btn btn-primary w-100 mt-auto">
-              <i class="bi bi-cart-plus"></i> Comprar
-            </a>
+            <p class="fw-bold text-success fs-4 mb-3">S/ 199.90</p>
+            <div class="d-flex gap-2 mt-auto">
+              <button type="button" class="btn btn-outline-secondary w-50" data-bs-toggle="modal" data-bs-target="#modalProducto1">Ver Detalles</button>
+              <a href="https://wa.me/51999999999?text=Hola%2C%20me%20interesan%20los%20Aud%C3%ADfonos" target="_blank" class="btn btn-primary w-50">Comprar</a>
+            </div>
           </div>
         </div>
       </div>
@@ -72,18 +70,17 @@
       <div class="col-md-4">
         <div class="card h-100 shadow-sm border-0">
           <div class="position-relative">
-            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80"
-                 class="card-img-top" alt="Reloj Minimalista" style="height:220px; object-fit:cover;">
-            <span class="badge bg-success position-absolute top-0 end-0 m-2 px-3 py-2">✨ Nuevo</span>
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Reloj" style="height:220px; object-fit:cover;">
+            <span class="badge bg-success position-absolute top-0 end-0 m-2 px-3 py-2 rounded-0">Nuevo</span>
           </div>
           <div class="card-body d-flex flex-column">
             <h5 class="card-title fw-bold">Reloj Minimalista</h5>
             <p class="card-text text-muted small flex-grow-1">Diseño elegante y resistente al agua.</p>
-            <p class="fw-bold text-success fs-5 mb-3">S/ 259.90</p>
-            <a href="https://wa.me/51999999999?text=Hola%2C%20me%20interesa%20el%20Reloj%20Minimalista"
-               target="_blank" rel="noopener" class="btn btn-primary w-100 mt-auto">
-              <i class="bi bi-cart-plus"></i> Comprar
-            </a>
+            <p class="fw-bold text-success fs-4 mb-3">S/ 259.90</p>
+            <div class="d-flex gap-2 mt-auto">
+              <button type="button" class="btn btn-outline-secondary w-50" data-bs-toggle="modal" data-bs-target="#modalProducto2">Ver Detalles</button>
+              <a href="https://wa.me/51999999999?text=Hola%2C%20me%20interesa%20el%20Reloj" target="_blank" class="btn btn-primary w-50">Comprar</a>
+            </div>
           </div>
         </div>
       </div>
@@ -92,118 +89,244 @@
       <div class="col-md-4">
         <div class="card h-100 shadow-sm border-0">
           <div class="position-relative">
-            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
-                 class="card-img-top" alt="Zapatillas Deportivas" style="height:220px; object-fit:cover;">
-            <span class="badge bg-warning text-dark position-absolute top-0 end-0 m-2 px-3 py-2">💸 Oferta</span>
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Zapatillas" style="height:220px; object-fit:cover;">
+            <span class="badge bg-warning text-dark position-absolute top-0 end-0 m-2 px-3 py-2 rounded-0">Oferta</span>
           </div>
           <div class="card-body d-flex flex-column">
             <h5 class="card-title fw-bold">Zapatillas Deportivas</h5>
             <p class="card-text text-muted small flex-grow-1">Comodidad y estilo para el día a día.</p>
-            <p class="fw-bold text-success fs-5 mb-3">S/ 149.90</p>
-            <a href="https://wa.me/51999999999?text=Hola%2C%20me%20interesan%20las%20Zapatillas%20Deportivas"
-               target="_blank" rel="noopener" class="btn btn-primary w-100 mt-auto">
-              <i class="bi bi-cart-plus"></i> Comprar
-            </a>
+            <p class="fw-bold text-success fs-4 mb-3">S/ 149.90</p>
+            <div class="d-flex gap-2 mt-auto">
+              <button type="button" class="btn btn-outline-secondary w-50" data-bs-toggle="modal" data-bs-target="#modalProducto3">Ver Detalles</button>
+              <a href="https://wa.me/51999999999?text=Hola%2C%20me%20interesan%20las%20Zapatillas" target="_blank" class="btn btn-primary w-50">Comprar</a>
+            </div>
           </div>
         </div>
       </div>
 
     </div>
+    
+    <div class="text-center mt-5">
+      <a href="productos.html" class="btn btn-dark btn-lg px-5 rounded-pill shadow">Ver todo el catálogo <i class="bi bi-arrow-right ms-2"></i></a>
+    </div>
   </div>
 </section>
 
-<!-- ================= PROMOCIONES ================= -->
-<section id="promociones" class="py-5 bg-light">
+<!-- MODALES DE PRODUCTOS -->
+<!-- Modal 1 -->
+<div class="modal fade" id="modalProducto1" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title fw-bold">Audífonos Inalámbricos</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body row p-4">
+        <div class="col-md-6">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded shadow" alt="Audífonos">
+        </div>
+        <div class="col-md-6 mt-3 mt-md-0">
+          <h4 class="text-success fw-bold mb-3">S/ 199.90</h4>
+          <p class="text-muted">Sumérgete en tu música con la mejor calidad. Estos audífonos cuentan con cancelación activa de ruido, 24 horas de batería y un diseño ergonómico para máxima comodidad.</p>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i>Bluetooth 5.2</li>
+            <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i>Cancelación de ruido</li>
+            <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i>Resistencia al agua IPX4</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <a href="https://wa.me/51999999999?text=Hola%2C%20quiero%20los%20Aud%C3%ADfonos" target="_blank" class="btn btn-primary">Comprar por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 2 -->
+<div class="modal fade" id="modalProducto2" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title fw-bold">Reloj Minimalista</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body row p-4">
+        <div class="col-md-6">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded shadow" alt="Reloj">
+        </div>
+        <div class="col-md-6 mt-3 mt-md-0">
+          <h4 class="text-success fw-bold mb-3">S/ 259.90</h4>
+          <p class="text-muted">Elegancia en tu muñeca. Reloj de diseño minimalista con correa de cuero genuino y maquinaria japonesa de alta precisión.</p>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i>Resistente al agua 30m</li>
+            <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i>Cristal de zafiro</li>
+            <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i>Garantía de 1 año</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <a href="https://wa.me/51999999999?text=Hola%2C%20quiero%20el%20Reloj" target="_blank" class="btn btn-primary">Comprar por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 3 -->
+<div class="modal fade" id="modalProducto3" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title fw-bold">Zapatillas Deportivas</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body row p-4">
+        <div class="col-md-6">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded shadow" alt="Zapatillas">
+        </div>
+        <div class="col-md-6 mt-3 mt-md-0">
+          <h4 class="text-success fw-bold mb-3">S/ 149.90</h4>
+          <p class="text-muted">Diseñadas para el máximo rendimiento. Amortiguación perfecta y materiales transpirables para mantener tus pies frescos todo el día.</p>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i>Suela antideslizante</li>
+            <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i>Tejido transpirable</li>
+            <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i>Disponibles en varias tallas</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <a href="https://wa.me/51999999999?text=Hola%2C%20quiero%20las%20Zapatillas" target="_blank" class="btn btn-primary">Comprar por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECCIÓN NOSOTROS -->
+<section id="nosotros" class="py-5 bg-light">
   <div class="container">
-    <h2 class="text-center mb-4 fw-bold">🔥 Promociones Especiales</h2>
+    <div class="row align-items-center">
+      <div class="col-md-6 mb-4 mb-md-0">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-4 shadow" alt="Nosotros">
+      </div>
+      <div class="col-md-6 px-md-5">
+        <h2 class="fw-bold mb-4 text-uppercase tracking-wide">Sobre Nosotros</h2>
+        <p class="text-muted fs-5">En TOMARKET nos dedicamos a ofrecer productos de la más alta calidad, seleccionados cuidadosamente para mejorar tu día a día.</p>
+        <p class="text-muted fs-5">Nuestro compromiso es brindarte una experiencia de compra segura, rápida y con la mejor atención personalizada. Gracias por confiar en nosotros.</p>
+        <ul class="list-unstyled mt-4 fs-5">
+          <li class="mb-3"><i class="bi bi-check-circle-fill text-success me-3"></i>Envíos a todo el Perú</li>
+          <li class="mb-3"><i class="bi bi-check-circle-fill text-success me-3"></i>Garantía de calidad</li>
+          <li><i class="bi bi-check-circle-fill text-success me-3"></i>Atención al cliente 24/7</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROMOCIONES -->
+<section id="promociones" class="py-5 bg-white">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold text-uppercase tracking-wide">Promociones Especiales</h2>
     <div class="row g-4">
       <div class="col-md-6">
-        <div class="p-4 rounded-4 shadow-sm text-white h-100" style="background: linear-gradient(45deg,#ff416c,#ff4b2b);">
-          <h4 class="fw-bold">2x1 en Productos Premium</h4>
-          <p class="mb-0">Válido hasta fin de mes. ¡Aprovecha ya!</p>
+        <div class="p-5 rounded-4 shadow text-white h-100" style="background: linear-gradient(45deg,#ff416c,#ff4b2b);">
+          <h3 class="fw-bold mb-3">2x1 en Productos Premium</h3>
+          <p class="mb-0 fs-5">Válido hasta fin de mes. Aprovecha esta oferta exclusiva.</p>
         </div>
       </div>
       <div class="col-md-6">
-        <div class="p-4 rounded-4 shadow-sm text-white h-100" style="background: linear-gradient(45deg,#1e3c72,#2a5298);">
-          <h4 class="fw-bold">Envío gratis + S/ 20 descuento</h4>
-          <p class="mb-0">En compras mayores a S/ 150.</p>
+        <div class="p-5 rounded-4 shadow text-white h-100" style="background: linear-gradient(45deg,#1e3c72,#2a5298);">
+          <h3 class="fw-bold mb-3">Envío gratis + S/ 20 descuento</h3>
+          <p class="mb-0 fs-5">En compras mayores a S/ 150. No dejes pasar la oportunidad.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= FORMULARIO DE CONTACTO ================= -->
+<!-- TESTIMONIOS -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold text-uppercase tracking-wide">Lo que dicen nuestros clientes</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm p-4 text-center">
+          <i class="bi bi-person-circle display-3 text-secondary mb-3"></i>
+          <p class="fst-italic text-muted fs-5">"Excelente atención, mi pedido llegó súper rápido. Los audífonos suenan increíbles."</p>
+          <h6 class="fw-bold mb-0 mt-3">Carlos Mendoza</h6>
+          <small class="text-muted">Lima</small>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm p-4 text-center">
+          <i class="bi bi-person-circle display-3 text-secondary mb-3"></i>
+          <p class="fst-italic text-muted fs-5">"La calidad del reloj es impresionante, se nota que es de muy buena marca. Totalmente recomendado."</p>
+          <h6 class="fw-bold mb-0 mt-3">María Fernández</h6>
+          <small class="text-muted">Arequipa</small>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm p-4 text-center">
+          <i class="bi bi-person-circle display-3 text-secondary mb-3"></i>
+          <p class="fst-italic text-muted fs-5">"Me encantó que respondan al toque por WhatsApp. Compraré de nuevo, sin duda."</p>
+          <h6 class="fw-bold mb-0 mt-3">Luis Paredes</h6>
+          <small class="text-muted">Trujillo</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULARIO -->
 <section id="contacto" class="py-5 bg-white">
   <div class="container">
     <div class="text-center mb-5">
-      <h2 class="fw-bold">Contáctanos</h2>
-      <p class="text-muted">Déjanos tus datos y te responderemos pronto</p>
+      <h2 class="fw-bold text-uppercase tracking-wide">Contáctanos</h2>
+      <p class="text-muted fs-5">Déjanos tus datos y te responderemos a la brevedad</p>
     </div>
     <div class="row justify-content-center">
       <div class="col-md-8 col-lg-6">
-        <!-- Formulario HTML nativo (sin JS propio) -->
-        <form action="https://formsubmit.co/tucorreo@ejemplo.com" method="POST" class="shadow p-4 rounded-4 bg-light">
-          
-          <!-- Configuración de FormSubmit -->
+        <form action="https://formsubmit.co/tucorreo@ejemplo.com" method="POST" class="shadow-lg p-5 rounded-4 bg-white border">
           <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_subject" value="Nuevo mensaje desde Mi Tienda">
-          
-          <div class="mb-3">
-            <label for="nombre" class="form-label fw-semibold">Nombre completo</label>
-            <input type="text" class="form-control" id="nombre" name="nombre"
-                   placeholder="Tu nombre" required minlength="3">
-          </div>
-          
-          <div class="mb-3">
-            <label for="email" class="form-label fw-semibold">Correo electrónico</label>
-            <input type="email" class="form-control" id="email" name="email"
-                   placeholder="tu@correo.com" required>
-          </div>
-          
-          <div class="mb-3">
-            <label for="telefono" class="form-label fw-semibold">Teléfono (opcional)</label>
-            <input type="tel" class="form-control" id="telefono" name="telefono"
-                   pattern="[0-9]{9}" placeholder="999999999">
-          </div>
+          <input type="hidden" name="_subject" value="Nuevo mensaje desde TOMARKET">
           
           <div class="mb-4">
-            <label for="mensaje" class="form-label fw-semibold">Mensaje</label>
-            <textarea class="form-control" id="mensaje" name="mensaje"
-                      rows="4" required minlength="10"
-                      placeholder="Cuéntanos qué producto te interesa..."></textarea>
+            <label for="nombre" class="form-label fw-bold">Nombre completo</label>
+            <input type="text" class="form-control form-control-lg" id="nombre" name="nombre" placeholder="Tu nombre" required minlength="3">
           </div>
-          
+          <div class="mb-4">
+            <label for="email" class="form-label fw-bold">Correo electrónico</label>
+            <input type="email" class="form-control form-control-lg" id="email" name="email" placeholder="tu@correo.com" required>
+          </div>
+          <div class="mb-4">
+            <label for="mensaje" class="form-label fw-bold">Mensaje</label>
+            <textarea class="form-control form-control-lg" id="mensaje" name="mensaje" rows="4" required minlength="10" placeholder="Cuéntanos qué producto te interesa..."></textarea>
+          </div>
           <div class="text-center">
-            <button class="btn btn-success btn-lg px-5 fw-bold" type="submit">
-              <i class="bi bi-send"></i> Enviar mensaje
+            <button class="btn btn-primary btn-lg px-5 fw-bold rounded-pill shadow" type="submit">
+              Enviar mensaje
             </button>
           </div>
         </form>
-
-        <p class="text-muted small text-center mt-3">
-          * También puedes escribirnos directo por WhatsApp con el botón verde 👇
-        </p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= BOTÓN WHATSAPP FLOTANTE ================= -->
-<a href="https://wa.me/51972458920?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20productos"
-   class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+<!-- WHATSAPP FLOTANTE -->
+<a href="https://wa.me/51999999999?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" class="whatsapp-float" target="_blank">
   <i class="bi bi-whatsapp"></i>
 </a>
 
-<!-- ================= FOOTER ================= -->
+<!-- FOOTER -->
 <footer class="bg-dark text-white text-center py-4">
   <div class="container">
-    <p class="mb-1 fw-bold">🛍️ Mi Tienda</p>
-    <p class="mb-0 small text-muted">© 2026 Mi Tienda. Todos los derechos reservados.</p>
+    <p class="mb-1 fw-bold fs-4 brand-logo">TOMARKET</p>
+    <p class="mb-0 small text-muted">© 2026 TOMARKET. Todos los derechos reservados.</p>
   </div>
 </footer>
 
-<!-- Bootstrap 5 JS (necesario para el menú hamburguesa en móvil) -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

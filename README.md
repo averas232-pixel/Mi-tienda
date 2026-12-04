@@ -10,4 +10,4 @@ Landing page de venta y promoción de productos.
 - ✅ Diseño responsive
 
 ## Autor
-Tu Nombre
+Antony Vera Sánchez
